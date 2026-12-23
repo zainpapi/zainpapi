@@ -43,6 +43,7 @@
 ## 🚀 My Projects
 
 <!-- PROJECTS:START -->
+- [**zana**](https://github.com/zainpapi/zana) — My Agent (JavaScript)
 - [**PakPhantom**](https://github.com/zainpapi/PakPhantom) — A powerful, Discord Bot Website built for every server. (HTML)
 - [**Zainuddin**](https://github.com/zainpapi/Zainuddin) (JavaScript)
 - [**Fun**](https://github.com/zainpapi/Fun) (HTML)
